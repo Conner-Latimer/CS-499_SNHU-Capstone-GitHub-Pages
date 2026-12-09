@@ -45,19 +45,19 @@ Watch my comprehensive code review walking through the original baseline archite
 * **Summary:** Refactored a tightly coupled Android inventory tracking application into a scalable **Model-View-ViewModel (MVVM)** and **Repository** architecture with reactive `LiveData` observers, defensive form validation guards, and automated **JUnit/Mockito** unit tests.
 * **Explore:**
   * [Read the Software Design & Engineering Narrative](./01-category-one-software-design/narrative.md)
-  * [View Original CS 360 Code]([./01-category-one-software-design/01-original/](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/tree/main/01-category-one-software-design/01-original/MyCS360ApplicationConnerLatimer))
-  * [View Enhanced MVVM & Test Code]([./01-category-one-software-design/02-enhanced/](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/tree/main/01-category-one-software-design/02-enhanced/MyCS360ApplicationConnerLatimer))
+  * [View Original CS 360 Code](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/tree/main/01-category-one-software-design/01-original/MyCS360ApplicationConnerLatimer)
+  * [View Enhanced MVVM & Test Code](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/tree/main/01-category-one-software-design/02-enhanced/MyCS360ApplicationConnerLatimer)
 
 ### 2. Algorithms and Data Structures — Custom Multi-Key Quick Sort Middleware (CS 340)
 * **Summary:** Engineered a standalone, recursive **Multi-Key Quick Sort** algorithm (`sorting_algorithms.py`) in Python memory to offload sorting tasks from MongoDB, complete with safe type-coercion comparators and empirical $O(N \log N)$ vs. $O(N^2)$ performance benchmarking.
 * **Explore:**
   * [Read the Algorithms & Data Structures Narrative](./02-category-two-algorithms/narrative.md)
-  * [View Original CS 340 Code](./02-category-two-algorithms/01-original/)
-  * [View Enhanced Sorting Engine & Dashboard](./02-category-two-algorithms/02-enhanced/)
+  * [View Original CS 340 Code](https://github.com)
+  * [View Enhanced Sorting Engine & Dashboard](https://github.com)
 
 ### 3. Databases — Hardened MongoDB & Docker Architecture (CS 340)
 * **Summary:** Migrated a sandbox-bound NoSQL database into a containerized **Docker Compose** deployment, eliminated plaintext credentials using environment variables, added schema validation and NoSQL `$` injection guards, implemented structured audit logging (`db_audit.log`), and replaced fragile positional DataFrame lookups with safe string keys.
 * **Explore:**
   * [Read the Databases Narrative](./03-category-three-databases/narrative.md)
-  * [View Original CS 340 Code](./03-category-three-databases/01-original/)
-  * [View Enhanced Hardened Database & Docker Files](./03-category-three-databases/02-enhanced/)
+  * [View Original CS 340 Code](https://github.com)
+  * [View Enhanced Hardened Database & Docker Files](https://github.com)
