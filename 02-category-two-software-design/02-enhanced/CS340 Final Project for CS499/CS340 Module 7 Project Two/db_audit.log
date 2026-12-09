@@ -1,0 +1,3 @@
+2026-11-25 19:18:34,119 - [CRITICAL] - Database authentication rejected: Authentication failed., full error: {'ok': 0.0, 'errmsg': 'Authentication failed.', 'code': 18, 'codeName': 'AuthenticationFailed'}
+2026-11-25 19:18:34,119 - [WARNING] - Create aborted: Database connection is offline.
+2026-11-25 19:18:34,119 - [WARNING] - Delete aborted: Database connection is offline.

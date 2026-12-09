@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  mongodb:
+    image: mongo:7.0
+    container_name: cs340_aac_mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: aacuser
+      MONGO_INITDB_ROOT_PASSWORD: SecureCapstonePassword2026
+      MONGO_INITDB_DATABASE: aac
+    volumes: - mongo_data:/data/db
+
+volumes:
+  mongo_data:
