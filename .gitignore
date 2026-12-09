@@ -1,0 +1,17 @@
+# Block real environment secrets (allows .env.example)
+.env
+
+# Block Python virtual environments and local package folders
+.venv/
+venv/
+libs/
+
+# Block Python and Jupyter auto-generated cache folders
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Block temporary test scripts and OS files
+test_sort.py
+.DS_Store
+Thumbs.db
