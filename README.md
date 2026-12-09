@@ -44,20 +44,20 @@ Watch my comprehensive code review walking through the original baseline archite
 ### 1. Software Design and Engineering — Android Mobile Inventory App (CS 360)
 * **Summary:** Refactored a tightly coupled Android inventory tracking application into a scalable **Model-View-ViewModel (MVVM)** and **Repository** architecture with reactive `LiveData` observers, defensive form validation guards, and automated **JUnit/Mockito** unit tests.
 * **Explore:**
-  * [Read the Software Design & Engineering Narrative](./01-category-one-software-design/narrative.md)
+  * [Read the Software Design & Engineering Narrative](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/blob/main/01-category-one-software-design/category-one-narrative.md)
   * [View Original CS 360 Code](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/tree/main/01-category-one-software-design/01-original/MyCS360ApplicationConnerLatimer)
   * [View Enhanced MVVM & Test Code](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/tree/main/01-category-one-software-design/02-enhanced/MyCS360ApplicationConnerLatimer)
 
 ### 2. Algorithms and Data Structures — Custom Multi-Key Quick Sort Middleware (CS 340)
 * **Summary:** Engineered a standalone, recursive **Multi-Key Quick Sort** algorithm (`sorting_algorithms.py`) in Python memory to offload sorting tasks from MongoDB, complete with safe type-coercion comparators and empirical $O(N \log N)$ vs. $O(N^2)$ performance benchmarking.
 * **Explore:**
-  * [Read the Algorithms & Data Structures Narrative](./02-category-two-algorithms/narrative.md)
-  * [View Original CS 340 Code](https://github.com)
-  * [View Enhanced Sorting Engine & Dashboard](https://github.com)
+  * [Read the Algorithms & Data Structures Narrative](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/blob/main/02-category-two-software-design/category-two-narrative.md)
+  * [View Original CS 340 Code](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/tree/main/02-category-two-software-design/01-original)
+  * [View Enhanced Sorting Engine & Dashboard]([https://github.com](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/tree/main/02-category-two-software-design/02-enhanced/CS340%20Final%20Project%20for%20CS499/CS340%20Module%207%20Project%20Two))
 
 ### 3. Databases — Hardened MongoDB & Docker Architecture (CS 340)
 * **Summary:** Migrated a sandbox-bound NoSQL database into a containerized **Docker Compose** deployment, eliminated plaintext credentials using environment variables, added schema validation and NoSQL `$` injection guards, implemented structured audit logging (`db_audit.log`), and replaced fragile positional DataFrame lookups with safe string keys.
 * **Explore:**
-  * [Read the Databases Narrative](./03-category-three-databases/narrative.md)
-  * [View Original CS 340 Code](https://github.com)
-  * [View Enhanced Hardened Database & Docker Files](https://github.com)
+  * [Read the Databases Narrative](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/blob/main/03-category-three-software-design/category-three-narrative.md)
+  * [View Original CS 340 Code](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/tree/main/03-category-three-software-design/01-original)
+  * [View Enhanced Hardened Database & Docker Files](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/tree/main/03-category-three-software-design/02-enhanced/CS340%20Final%20Project%20for%20CS499/CS340%20Module%207%20Project%20Two)
