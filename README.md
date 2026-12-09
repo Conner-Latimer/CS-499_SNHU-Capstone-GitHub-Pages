@@ -45,8 +45,8 @@ Watch my comprehensive code review walking through the original baseline archite
 * **Summary:** Refactored a tightly coupled Android inventory tracking application into a scalable **Model-View-ViewModel (MVVM)** and **Repository** architecture with reactive `LiveData` observers, defensive form validation guards, and automated **JUnit/Mockito** unit tests.
 * **Explore:**
   * [Read the Software Design & Engineering Narrative](./01-category-one-software-design/narrative.md)
-  * [View Original CS 360 Code](./01-category-one-software-design/01-original/)
-  * [View Enhanced MVVM & Test Code](./01-category-one-software-design/02-enhanced/)
+  * [View Original CS 360 Code]([./01-category-one-software-design/01-original/](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/tree/main/01-category-one-software-design/01-original/MyCS360ApplicationConnerLatimer))
+  * [View Enhanced MVVM & Test Code]([./01-category-one-software-design/02-enhanced/](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/tree/main/01-category-one-software-design/02-enhanced/MyCS360ApplicationConnerLatimer))
 
 ### 2. Algorithms and Data Structures — Custom Multi-Key Quick Sort Middleware (CS 340)
 * **Summary:** Engineered a standalone, recursive **Multi-Key Quick Sort** algorithm (`sorting_algorithms.py`) in Python memory to offload sorting tasks from MongoDB, complete with safe type-coercion comparators and empirical $O(N \log N)$ vs. $O(N^2)$ performance benchmarking.
