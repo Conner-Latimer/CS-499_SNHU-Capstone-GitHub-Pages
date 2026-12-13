@@ -53,7 +53,8 @@ Watch my comprehensive code review walking through the original baseline archite
 * **Explore:**
   * [Read the Algorithms & Data Structures Narrative](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/blob/main/02-category-two-software-design/category-two-narrative.md)
   * [View Original CS 340 Code](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/tree/main/02-category-two-software-design/01-original)
-  * [View Enhanced Sorting Engine & Dashboard](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/tree/main/02-category-two-software-design/02-enhanced/CS340%20Final%20Project%20for%20CS499/CS340%20Module%207%20Project%20Two)
+  * [View Enhanced Sorting Engine & Dashboard](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/tree/main/02-category-two-software-design/02-enhanced)
+
 
 ### 3. Databases — Hardened MongoDB & Docker Architecture (CS 340)
 * **Summary:** Migrated a sandbox-bound NoSQL database into a containerized **Docker Compose** deployment, eliminated plaintext credentials using environment variables, added schema validation and NoSQL `$` injection guards, implemented structured audit logging (`db_audit.log`), and replaced fragile positional DataFrame lookups with safe string keys.
