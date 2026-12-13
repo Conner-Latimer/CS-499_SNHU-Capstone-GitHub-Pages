@@ -2,6 +2,8 @@
 
 Welcome to my Computer Science Capstone ePortfolio. This site showcases my technical growth, software engineering projects, and capstone enhancements completed during my Bachelor of Science in Computer Science program at Southern New Hampshire University.
 
+**Core Technologies:** Java • Python • C++ • SQLite • MongoDB • Docker • JUnit & Mockito • Dash/Plotly • Git/GitHub
+
 ---
 
 ## Professional Self-Assessment
@@ -24,7 +26,7 @@ Across my Computer Science program—both inside and outside the artifacts featu
 The three enhanced artifacts presented in this ePortfolio work together to demonstrate end-to-end, full-stack engineering capability across mobile frontends, Python middleware, and containerized database infrastructure:
 
 1. **Software Design and Engineering — Android Mobile Inventory App (CS 360):** Showcases frontend and mobile architecture skills. I dismantled a tightly coupled Java/SQLite prototype and refactored it into a decoupled **MVVM and Repository** architecture with reactive `LiveData` streams, strict form-input boundary guards, and automated **JUnit/Mockito** unit tests.
-2. **Algorithms and Data Structures — Custom Multi-Key Quick Sort Middleware (CS 340):** Showcases backend algorithmic problem-solving and performance optimization. I engineered a standalone, recursive **Multi-Key Quick Sort** engine (`sorting_algorithms.py`) in Python memory to offload sorting tasks from the database cluster, achieving measurable O(N log N) efficiency gains verified via micro-benchmark telemetry.
+2. **Algorithms and Data Structures — Custom Multi-Key Quick Sort Middleware (CS 340):** Showcases backend algorithmic problem-solving and performance optimization. I engineered a standalone, recursive **Multi-Key Quick Sort** engine (`sorting_algorithms.py`) in Python memory to offload sorting tasks from the database cluster, sorting 1,500 records in **8.88 ms** compared to **515.64 ms** for an $O(N^2)$ Bubble Sort baseline—a **58x performance improvement.
 3. **Databases — Hardened MongoDB & Docker Architecture (CS 340):** Showcases secure backend data engineering and infrastructure management. Building on the same client/server dashboard, I containerized MongoDB 7.0 with **Docker Compose**, removed plaintext credentials in favor of environment variables, added schema validation and NoSQL `$` injection guards, implemented structured exception logging (`db_audit.log`), and replaced fragile positional DataFrame lookups with safe string key checks.
 
 Together, these artifacts reflect my growth as a computer scientist and demonstrate my readiness to design, test, optimize, and secure complex software systems in a professional engineering role.
