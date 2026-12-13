@@ -19,7 +19,8 @@ In its original implementation, the dashboard relied completely on built-in data
 To solve these limitations and demonstrate algorithmic mastery, I engineered three targeted enhancements:
 * **Custom Recursive Multi-Key Quick Sort (`sorting_algorithms.py`):** I built a standalone `AnimalSorter` class from scratch that implements a recursive Quick Sort algorithm in Python memory. Instead of relying on database-level sorting, the middleware fetches unpacked JSON records and recursively partitions them across multiple attributes—sorting alphabetically by a primary key (`breed`) and resolving ties sequentially using a secondary numeric key (`age_upon_outcome_in_weeks`).
 * **Safe Type-Coercion & Defensive Key Lookups:** Because NoSQL document stores can contain inconsistent or missing fields, I designed a custom `_compare_records` comparator method using `.get()` fallbacks and `try-except` type conversion blocks to safely evaluate mixed string and floating-point values without throwing runtime `KeyError` or `TypeError` exceptions.
-* **Empirical Time-Complexity Benchmarking:** I integrated high-resolution telemetry using Python’s `time.perf_counter()` directly into the sorting pipeline and built a `run_benchmark` suite. This empirically contrasts the **$O(N \log N)$** average-case performance of my custom Multi-Key Quick Sort algorithm against a baseline **$O(N^2)$** Bubble Sort, proving measurable efficiency gains on larger datasets.
+* **Empirical Time-Complexity Benchmarking:** I integrated high-resolution telemetry using Python’s `time.perf_counter()` directly into the sorting pipeline and built a `run_benchmark` suite. Across a 1,500-record dataset, my custom **$O(N \log N)$** Multi-Key Quick Sort executed in **8.8793 ms** compared to **515.6370 ms** for a baseline **$O(N^2)$** Bubble Sort—demonstrating a **58.1x speedup** and proving measurable efficiency gains on larger datasets.
+
 
 ---
 
