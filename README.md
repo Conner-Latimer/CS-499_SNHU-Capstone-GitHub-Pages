@@ -53,7 +53,7 @@ Watch my comprehensive code review walking through the original baseline archite
 * **Explore:**
   * [Read the Algorithms & Data Structures Narrative](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/blob/main/02-category-two-software-design/category-two-narrative.md)
   * [View Original CS 340 Code](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/tree/main/02-category-two-software-design/01-original)
-  * [View Enhanced Sorting Engine & Dashboard](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/tree/main/02-category-two-software-design/02-enhanced)
+  * [View Enhanced Sorting Engine & Dashboard](https://github.com/Conner-Latimer/CS-499_SNHU-Capstone-GitHub-Pages/tree/main/02-category-two-software-design/02-enhanced/CS340%20Final%20Project%20for%20CS499/CS340%20Module%207%20Project%20Two)
 
 
 ### 3. Databases — Hardened MongoDB & Docker Architecture (CS 340)
